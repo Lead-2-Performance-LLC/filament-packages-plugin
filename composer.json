@@ -27,6 +27,7 @@
             "pestphp/pest-plugin": true
         }
     },
+    "minimum-stability": "dev",
     "scripts": {
         "test": [
             "vendor/bin/pest"
