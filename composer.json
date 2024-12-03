@@ -1,7 +1,6 @@
 {
     "name": "ralphjsmit/packages",
     "type": "composer-plugin",
-    "version": "1.0.0",
     "require": {
         "php": "^8.0",
         "composer-plugin-api": "^2.0",
@@ -33,5 +32,11 @@
         "test": [
             "vendor/bin/pest"
         ]
-    }
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/Lead-2-Performance/filament-packages-plugin"
+        }
+    ]
 }
